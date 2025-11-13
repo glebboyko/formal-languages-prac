@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dumb_re"
+version = "929543.0.1"
+authors = [
+    { name = "Gleb Boiko", email = "gleb.boiko@lafresa.org" },
+]
+description = "Really dumb re"
+readme = "README.md"
+requires-python = ">=3.11"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+dependencies = []
